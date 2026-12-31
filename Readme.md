@@ -5,12 +5,12 @@
 
 <!-- Oscilloscope / Terminal Typing Line -->
 <a href="https://github.com/Mpranavkamath">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=00E5FF&center=true&vCenter=true&width=640&lines=⚡+Pursuing+B.E.+in+Electrical+Engineering;⚡+CAD+Automation+%26+.NET+Tooling;⚡+Power+Electronics+%7C+PCB+Design+%7C+STM32;⚡+From+Schematic+to+Silicon+%26+Code" alt="Typing SVG" />
+
 </a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
+
 [![Email](https://img.shields.io/badge/Email-FFB300?style=for-the-badge&logo=gmail&logoColor=0D1117)](mailto:your@email.com)
 [![GitHub](https://img.shields.io/badge/GitHub-00E5FF?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Mpranavkamath)
 
