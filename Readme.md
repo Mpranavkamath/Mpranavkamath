@@ -14,8 +14,11 @@
 [![GitHub](https://img.shields.io/badge/GitHub-00E5FF?style=for-the-badge&logo=github&logoColor=0D1117)](https://github.com/Mpranavkamath)
 
 </div>
+<div align="center">
+for any enquiries, please reach-out via mail
 
----
+</div>
+
 
 ### `// What I Build`
 
@@ -33,17 +36,17 @@ Construction defect tracking with photo logs, vendor close-out and PDF/Excel rep
 [![Watch demo on YouTube](https://img.shields.io/badge/Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/lA33hHYPwrc)
 
 2.**Room Matrix Generator**<br/>
-[Add one-line description]<br/>
+Room labelling addon for AutoCad and Ares Commander<br/>
 `AutoCAD`·`.NET` <br/>
 [![Watch demo on YouTube](https://img.shields.io/badge/Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/ok4YD0sDac4)
 
 3.**Autodrafter**<br/>
-AI assistant for CAD: type what you need and it draws it in ARES, one step at a time.<br/>
+AI assistant for CAD: type what you need and it draws it in ARES,AutoCAD.<br/>
 `Lisp` `Claude` `ARES Commander` `AutoCad`<br/>
 [![Watch demo on YouTube](https://img.shields.io/badge/Watch_Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/tTvzFwoGlPg)
 
 4.**Cable Scheduler**<br/>
-A cable layer automation addon. Built at a firm’s request based on Room Matrix Generator. Turns cable schedule entries in CAD drawings into structured data.<br/>
+A cable layer automation addon. Built at a firm’s request based on Room Matrix Generator.<br/>
 · `Ares Commander`· `AutoCad`·`.NET` <br/>
 
 #### Hardware & Power Electronics
